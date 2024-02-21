@@ -20,18 +20,25 @@ tkinter (as tk):
 ## Configuration (CFG Class):
 <br>**device**:</br>
 <br>Specifies whether the code should run on the CPU ("cpu").</br>
+
 <br>**seed**:</br>
 <br>A seed value (42) used for reproducibility.</br>
+
 <br>**generator**:</br>
 <br>Initializes a random number generator with the specified seed.</br>
+
 <br>**image_gen_steps**:</br>
 <br>Number of steps for image generation (35).</br>
+
 <br>**image_gen_model_id**:</br>
 <br>Identifier for the pre-trained image generation model.</br>
+
 <br>**image_gen_size**:</br>
 <br>Desired size of the generated image (2048x2048 pixels).</br>
+
 <br>**image_gen_guidance_scale**:</br>
 <br>A scale parameter used in image generation (set to 9).</br>
+
 <br>**Model Initialization**:</br>
 <br>The StableDiffusionPipeline model is created using the specified pre-trained model identifier. The model is configured to run on the CPU and with a specific torch data type and precision. The model is moved to the specified device (CPU in this case).</br>
 
@@ -50,6 +57,7 @@ tkinter (as tk):
 <br>A canvas is included for displaying the generated image.</br>
 
 ## Image Generation Function:
+
 **generate_image()**:
 <br>Clears the canvas.</br>
 <br>Retrieves the input text from the entry box.</br>
@@ -60,10 +68,12 @@ tkinter (as tk):
 Clears the content of the canvas.
 
 ## Running the GUI:
+
 Main Loop:
 <br> The main loop (window.mainloop()) keeps the GUI running and responsive.</br>
 User Interaction:
 <br> Users can input text, click the "Generate" button, and view the resulting image on the canvas.</br>
 
 ## Conclusion:
+
 This GUI provides a user-friendly interface for generating images from text using a Stable Diffusion-based model. Users can experiment with different input texts and observe the corresponding image generations in real-time.

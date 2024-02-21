@@ -71,7 +71,7 @@ Clears the content of the canvas.
 
 Main Loop:
 <br> The main loop (window.mainloop()) keeps the GUI running and responsive.</br>
-User Interaction:
+<br>User Interaction:</br>
 <br> Users can input text, click the "Generate" button, and view the resulting image on the canvas.</br>
 
 ## Conclusion:
